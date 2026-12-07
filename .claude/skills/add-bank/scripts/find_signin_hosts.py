@@ -20,7 +20,7 @@ from urllib.parse import urlparse
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 SIGNIN_PATH = re.compile(r"sign[-_]?(?:in|on)|log[-_]?(?:in|on)|/auth\b|/auth/", re.I)
-SIGNIN_HOST = re.compile(r"^(?:secure|login|logon|signin|signon|auth|online|verified|connect|my|banking|onlinebanking)\b", re.I)
+SIGNIN_HOST = re.compile(r"^(?:www\.)?(?:secure|login|logon|signin|signon|auth|online|verified|connect|my|banking|onlinebanking|internetbanking|netbanking|retail)\b", re.I)
 # Hosts that are rarely a customer sign-in endpoint.
 NOISE = re.compile(r"(?:^|[.-])(?:dev\d*|sit\w*|uat\w*|qa\d*|test\w*|preview\w*|review\w*|pt\d*|stage|staging|content\d*|static|cdn|assets?|images?|media)[.-]", re.I)
 

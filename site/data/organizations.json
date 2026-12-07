@@ -222,6 +222,1112 @@
           "status": "unknown"
         }
       }
+    },
+    {
+      "id": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.goldmansachs.com",
+        "www.marcus.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.goldmansachs.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "www.marcus.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "us-bank",
+      "name": "U.S. Bank",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.usbank.com",
+        "onlinebanking.usbank.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.usbank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "onlinebanking.usbank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "pnc",
+      "name": "PNC",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.pnc.com",
+        "secure.pnc.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.pnc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.pnc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "truist",
+      "name": "Truist",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.truist.com",
+        "dias.bank.truist.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.truist.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "dias.bank.truist.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bny",
+      "name": "BNY",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.bny.com",
+        "authhub.bny.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bny.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "authhub.bny.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "hsbc-uk",
+      "name": "HSBC UK",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.hsbc.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.hsbc.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "barclays",
+      "name": "Barclays",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.barclays.co.uk",
+        "bank.barclays.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.barclays.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "bank.barclays.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "lloyds-bank",
+      "name": "Lloyds Bank",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.lloydsbank.com",
+        "online.lloydsbank.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.lloydsbank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "online.lloydsbank.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "natwest",
+      "name": "NatWest",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.natwest.com",
+        "www.onlinebanking.natwest.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.natwest.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.onlinebanking.natwest.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "standard-chartered",
+      "name": "Standard Chartered",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.sc.com",
+        "retail.sc.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.sc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "retail.sc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.nationwide.co.uk",
+        "onlinebanking.nationwide.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.nationwide.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "onlinebanking.nationwide.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "santander-uk",
+      "name": "Santander UK",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.santander.co.uk",
+        "retail.santander.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.santander.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "retail.santander.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "coventry-building-society",
+      "name": "Coventry Building Society",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.coventrybuildingsociety.co.uk",
+        "secure.coventrybuildingsociety.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.coventrybuildingsociety.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.coventrybuildingsociety.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "yorkshire-building-society",
+      "name": "Yorkshire Building Society",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.ybs.co.uk",
+        "online.ybs.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.ybs.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "online.ybs.co.uk",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "tsb",
+      "name": "TSB",
+      "industry": "Banking",
+      "country": "GB",
+      "probe_hosts": [
+        "www.tsb.co.uk",
+        "internetbanking.tsb.co.uk"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.tsb.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "internetbanking.tsb.co.uk",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "sbi.bank.in",
+        "yonoretail.sbi.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)"
+          ],
+          "hosts": [
+            {
+              "host": "sbi.bank.in",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "yonoretail.sbi.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "hdfc-bank",
+      "name": "HDFC Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.hdfc.bank.in",
+        "now.hdfc.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.hdfc.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "now.hdfc.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "icici-bank",
+      "name": "ICICI Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.icici.bank.in",
+        "retailnetbanking.icici.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.icici.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "retailnetbanking.icici.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bank-of-baroda",
+      "name": "Bank of Baroda",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "bankofbaroda.bank.in",
+        "bobibanking.bankofbaroda.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "bankofbaroda.bank.in",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "bobibanking.bankofbaroda.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "punjab-national-bank",
+      "name": "Punjab National Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.pnb.bank.in",
+        "iretail.pnb.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)"
+          ],
+          "hosts": [
+            {
+              "host": "www.pnb.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "iretail.pnb.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "axis-bank",
+      "name": "Axis Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.axis.bank.in",
+        "omni.axis.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.axis.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "omni.axis.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "canara-bank",
+      "name": "Canara Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.canarabank.bank.in",
+        "online.canarabank.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.canarabank.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "online.canarabank.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "union-bank-of-india",
+      "name": "Union Bank of India",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "www.unionbankofindia.bank.in",
+        "www.unionbankonline.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.unionbankofindia.bank.in",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.unionbankonline.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bank-of-india",
+      "name": "Bank of India",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "bankofindia.bank.in",
+        "uaibconnect.bankofindia.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "bankofindia.bank.in",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "uaibconnect.bankofindia.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "indian-bank",
+      "name": "Indian Bank",
+      "industry": "Banking",
+      "country": "IN",
+      "probe_hosts": [
+        "indianbank.bank.in",
+        "online.indianbank.bank.in"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "indianbank.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "online.indianbank.bank.in",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
     }
   ]
 }

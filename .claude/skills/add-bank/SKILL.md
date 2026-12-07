@@ -40,9 +40,14 @@ The script fetches the home page once and ranks hosts on the bank's domain:
 - `link` means sign-in URLs point there,
 - `name` means the host name looks like a sign-in host (`secure.`, `online.`, …).
 
-Pick the top candidate when it has `form` or `link` evidence. Skip a business or commercial
-banking portal, such as a "CashPro" host for treasury clients. The tracker rates the consumer
-sign-in host.
+Pick the top candidate when it has `form` or `link` evidence. Skip a business, corporate or
+commercial banking portal, such as "CashPro" or "Corporate Online". The tracker rates the
+consumer (personal) sign-in host. When candidates are close, confirm with the link text on the
+home page: the host behind "Log in to Internet Banking" or "Personal sign on" is the one.
+
+If the bank has no retail banking (an investment or custody bank), test its main site plus the
+client sign-in host it links to. Prefer a consumer brand where one exists, such as Marcus for
+Goldman Sachs. Say so in your report.
 
 - If the script says **no sign-in host found**, the form is probably on the main host. Then use that host only.
 - If the fetch **fails or times out** (some banks block scripts), fetch the home page with the `web-fetch` agent. Ask it which host the "Sign in" / "Log in" link or form points to. If that also fails, ask the user.
