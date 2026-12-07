@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "organizations": [
+    {
+      "id": "bank-of-america",
+      "name": "Bank of America",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.bankofamerica.com",
+        "secure.bankofamerica.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bankofamerica.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.bankofamerica.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "wells-fargo",
+      "name": "Wells Fargo",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.wellsfargo.com",
+        "connect.secure.wellsfargo.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.wellsfargo.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "connect.secure.wellsfargo.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "chase",
+      "name": "Chase",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.chase.com",
+        "secure.chase.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.chase.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.chase.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.citi.com",
+        "online.citi.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.citi.com",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "online.citi.com",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One",
+      "industry": "Banking",
+      "country": "US",
+      "probe_hosts": [
+        "www.capitalone.com",
+        "verified.capitalone.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.capitalone.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "verified.capitalone.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-07",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    }
+  ]
+}

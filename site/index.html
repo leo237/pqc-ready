@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Tracks how ready organizations are for post-quantum cryptography, by industry and country.">
+  <title>PQC Readiness Tracker</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Post-quantum cryptography</p>
+      <h1>PQC Readiness Tracker</h1>
+      <p class="lede">How ready organizations are for post-quantum cryptography, across three places their data travels or rests.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="Filters">
+      <label class="field">
+        <span>Industry</span>
+        <select id="filter-industry" disabled><option value="">All industries</option></select>
+      </label>
+      <label class="field">
+        <span>Country</span>
+        <select id="filter-country" disabled><option value="">All countries</option></select>
+      </label>
+      <p id="row-count" class="row-count" aria-live="polite"></p>
+    </section>
+
+    <div id="load-status" class="load-status" role="status" tabindex="-1"><p>Loading…</p></div>
+
+    <div class="table-scroll">
+      <table id="tracker" hidden>
+        <caption class="visually-hidden">PQC readiness by organization. Column headers sort the table.</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-sort="name" aria-sort="ascending"><button type="button">Organization<span class="sort-icon" aria-hidden="true"></span></button></th>
+            <th scope="col" data-sort="industry"><button type="button">Industry<span class="sort-icon" aria-hidden="true"></span></button></th>
+            <th scope="col" data-sort="country"><button type="button">Country<span class="sort-icon" aria-hidden="true"></span></button></th>
+            <th scope="col" data-sort="transit_public"><button type="button">Transit (public)<span class="sort-icon" aria-hidden="true"></span></button></th>
+            <th scope="col" data-sort="transit_internal"><button type="button">Transit (internal)<span class="sort-icon" aria-hidden="true"></span></button></th>
+            <th scope="col" data-sort="at_rest"><button type="button">At rest<span class="sort-icon" aria-hidden="true"></span></button></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <section class="legend" aria-labelledby="legend-title">
+      <h2 id="legend-title">Legend</h2>
+      <ul>
+        <li><span class="badge badge-ready"><span class="badge-icon" aria-hidden="true">✓</span><span class="badge-label">PQC Ready</span></span> Evidence shows post-quantum safe algorithms in use.</li>
+        <li><span class="badge badge-not_ready"><span class="badge-icon" aria-hidden="true">✕</span><span class="badge-label">Not Ready</span></span> Evidence shows algorithms that a quantum computer could break.</li>
+        <li><span class="badge badge-unknown"><span class="badge-icon" aria-hidden="true">?</span><span class="badge-label">Status Unknown</span></span> No direct test or official source names the algorithms in use.</li>
+      </ul>
+      <p class="hint">Select <span class="info-button info-sample" aria-hidden="true">i</span> next to a status to see the algorithms and the evidence.</p>
+    </section>
+
+    <section class="method" aria-labelledby="method-title">
+      <h2 id="method-title">Methodology</h2>
+      <dl>
+        <dt>Transit (public)</dt>
+        <dd>A direct test of the main website and the online banking sign-in host. The test makes one TLS handshake per host and offers the same key exchange groups as a current Chrome or Firefox. <strong>PQC Ready</strong> means every host negotiated a hybrid ML-KEM group such as X25519MLKEM768. <strong>Not Ready</strong> means a host negotiated a classical group such as X25519. Certificate signatures are shown but do not affect the status, because public certificate authorities do not issue post-quantum certificates yet.</dd>
+        <dt>Transit (internal)</dt>
+        <dd>Only an official source from the organization counts, such as its website, a regulatory filing, or a named executive's statement. Press coverage, vendor case studies and plans do not count.</dd>
+        <dt>At rest</dt>
+        <dd>Only an official source counts. AES-256 counts as post-quantum safe; AES-128 does not. Key-wrapping algorithms are not assessed.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="as-of"></p>
+      <p>Statuses describe public evidence on the date shown. They are not a security audit.</p>
+    </div>
+  </footer>
+
+  <div id="evidence-tooltip" class="tooltip" popover="manual" role="dialog" aria-label="Evidence"></div>
+</body>
+</html>
