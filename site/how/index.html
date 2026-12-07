@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="How the PQC Readiness Tracker tests and rates organizations for post-quantum cryptography.">
+  <title>How we assess readiness · PQC Readiness Tracker</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="doc">
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow"><a href="../">← PQC Readiness Tracker</a></p>
+      <h1>How we assess readiness</h1>
+      <p class="lede">What each status means, how we test it, which evidence counts, and where the method stops.</p>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <nav class="toc" aria-label="On this page">
+      <ul>
+        <li><a href="#why">Why post-quantum readiness matters</a></li>
+        <li><a href="#statuses">The three statuses</a></li>
+        <li><a href="#public">Transit (public): direct test</a></li>
+        <li><a href="#internal">Transit (internal): official claims</a></li>
+        <li><a href="#at-rest">At rest: official claims</a></li>
+        <li><a href="#evidence">What counts as evidence</a></li>
+        <li><a href="#limits">Limits of this method</a></li>
+        <li><a href="#reproduce">Check a result yourself</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+      </ul>
+    </nav>
+
+    <section id="why">
+      <h2>Why post-quantum readiness matters</h2>
+      <p>Most encrypted connections today agree on their keys with elliptic-curve or RSA cryptography. A large enough quantum computer could break both. Nobody has built one yet, but encrypted traffic recorded today could be decrypted once one exists. This threat is called <em>harvest now, decrypt later</em>. Bank data often stays sensitive for years, so the threat is real for banks today.</p>
+      <p>In 2024, NIST published post-quantum standards: ML-KEM for key exchange (FIPS 203) and ML-DSA and SLH-DSA for signatures (FIPS 204 and 205). The tracker shows whether an organization uses them, or a quantum-safe equivalent, in three places its data travels or rests.</p>
+    </section>
+
+    <section id="statuses">
+      <h2>The three statuses</h2>
+      <ul class="legend-list">
+        <li><span class="badge badge-ready"><span class="badge-icon" aria-hidden="true">✓</span><span class="badge-label">PQC Ready</span></span> <span>Evidence shows post-quantum safe algorithms in use.</span></li>
+        <li><span class="badge badge-not_ready"><span class="badge-icon" aria-hidden="true">✕</span><span class="badge-label">Not Ready</span></span> <span>Evidence shows algorithms that a quantum computer could break.</span></li>
+        <li><span class="badge badge-unknown"><span class="badge-icon" aria-hidden="true">?</span><span class="badge-label">Status Unknown</span></span> <span>No direct test or official source names the algorithms in use.</span></li>
+      </ul>
+      <p>"PQC Ready" and "Not Ready" are claims about an organization, so each one always names the algorithms behind it. Select the <span class="info-button info-sample" aria-hidden="true">i</span> next to a status to see them, with the hosts tested, the date, and a source link where there is one. Without that evidence, a cell says "Status Unknown". It never guesses.</p>
+      <p>"Status Unknown" does not mean an organization is unprepared. It means that nothing public names the algorithms. Internal systems are rarely described in public, so most of those cells are Unknown.</p>
+    </section>
+
+    <section id="public">
+      <h2>Transit (public): direct test</h2>
+      <p>This dimension covers the connection between a customer's browser and the organization's website. It is the only dimension that an outsider can test directly, so the tracker tests it rather than relying on claims.</p>
+
+      <h3>Which hosts we test</h3>
+      <p>For each organization we test two hosts:</p>
+      <ul>
+        <li><strong>The main website</strong>, such as <code>www.chase.com</code>.</li>
+        <li><strong>The online banking sign-in host</strong>, such as <code>secure.chase.com</code>. This is the host that the "Sign in" form posts to, or that signed-in traffic uses. It often sits behind a different network provider from the marketing site.</li>
+      </ul>
+      <p>If an organization signs customers in on its main host, we test only that host. The hosts tested for each organization are listed in its tooltip.</p>
+
+      <h3>How the test works</h3>
+      <ol>
+        <li>We open one TLS connection to port 443 of each host, with the host name in SNI, using OpenSSL 3.5.</li>
+        <li>We offer the key exchange groups that current Chrome and Firefox offer, in their order: <code>X25519MLKEM768</code>, <code>X25519</code>, <code>secp256r1</code>, <code>secp384r1</code>. The server then picks one, exactly as it would for a real visitor.</li>
+        <li>We check the certificate against the public trust store and the host name. If the check fails, we record the host as unreachable. This stops a network proxy from being mistaken for the bank.</li>
+        <li>We record the negotiated group, the TLS version, and the certificate signature algorithm. We send no HTTP request, and the load is the same as one page visit.</li>
+      </ol>
+
+      <h3>How we rate the result</h3>
+      <table class="rules">
+        <thead><tr><th scope="col">What the hosts negotiated</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><td>Every host negotiated a hybrid ML-KEM group (<code>X25519MLKEM768</code>, <code>SecP256r1MLKEM768</code> or <code>SecP384r1MLKEM1024</code>)</td><td>PQC Ready</td></tr>
+          <tr><td>Any reachable host negotiated a classical group (<code>X25519</code>, <code>secp256r1</code>, static RSA, …)</td><td>Not Ready</td></tr>
+          <tr><td>No host was reachable, or some hosts were hybrid and the rest unreachable</td><td>Status Unknown</td></tr>
+        </tbody>
+      </table>
+      <p>The strictest host decides. A customer's session usually crosses both hosts, and one classical connection exposes that traffic. A host that could not be reached gives no evidence, so it can never make an organization "PQC Ready".</p>
+      <p><strong>Hybrid</strong> groups combine ML-KEM with a classical algorithm. The connection stays secure if either one holds. This is how browsers deploy post-quantum key exchange today.</p>
+      <p><strong>TLS 1.2</strong> has no standard post-quantum key exchange. A server that does not support TLS 1.3 is therefore "Not Ready" on this dimension.</p>
+
+      <h3>Why signatures do not affect the status</h3>
+      <p>The certificate signature, such as <code>rsa_pss_rsae_sha256</code>, proves who the server is at the moment of connection. A future quantum computer cannot reach back in time to forge one. Recorded traffic is protected by the key exchange alone. Public certificate authorities also do not issue post-quantum certificates yet, so no website could pass a signature rule. We show the signature in the tooltip and will revisit this when post-quantum certificates become available.</p>
+    </section>
+
+    <section id="internal">
+      <h2>Transit (internal): official claims</h2>
+      <p>This dimension covers traffic between an organization's own systems: data centers, cloud services, and internal APIs. Outsiders cannot observe it, so the only evidence is what the organization says.</p>
+      <p>A cell becomes "PQC Ready" or "Not Ready" only when an <a href="#evidence">official source</a> names the algorithms in use. For example, "internal service traffic uses TLS 1.3 with X25519MLKEM768" would count. A statement of plans, such as "we are preparing for post-quantum cryptography", names nothing in use, so the cell stays "Status Unknown".</p>
+    </section>
+
+    <section id="at-rest">
+      <h2>At rest: official claims</h2>
+      <p>This dimension covers stored data: databases, backups, and files. As with internal transit, it relies on official claims.</p>
+      <p>Stored data is usually encrypted with a symmetric cipher such as AES. A quantum computer weakens symmetric ciphers far less than it weakens RSA or elliptic curves. Grover's algorithm roughly halves the effective key length. We therefore rate:</p>
+      <ul>
+        <li><strong>AES-256</strong>: PQC Ready. About 128-bit strength remains against a quantum attacker, which NIST and NSA (CNSA 2.0) treat as sufficient.</li>
+        <li><strong>AES-128</strong>: Not Ready. About 64-bit strength would remain.</li>
+      </ul>
+      <p>The keys that encrypt stored data are often protected in turn by RSA or elliptic-curve key wrapping, and that wrapping is a quantum risk. Organizations rarely publish it, so we do not assess it yet. A "PQC Ready" at-rest status speaks to the data cipher only.</p>
+      <p>A phrase such as "256-bit encryption" on a security page does not count. It does not name the cipher, and it usually describes the browser connection, not stored data.</p>
+    </section>
+
+    <section id="evidence">
+      <h2>What counts as evidence</h2>
+      <table class="rules">
+        <thead><tr><th scope="col">Dimension</th><th scope="col">Accepted evidence</th></tr></thead>
+        <tbody>
+          <tr><td>Transit (public)</td><td>Our direct test only. A test is direct and repeatable, so it overrides any claim.</td></tr>
+          <tr><td>Transit (internal)</td><td>An official source that names the algorithms in use.</td></tr>
+          <tr><td>At rest</td><td>An official source that names the cipher in use.</td></tr>
+        </tbody>
+      </table>
+      <p>An <strong>official source</strong> is published by the organization itself:</p>
+      <ul>
+        <li>its own website or engineering blog,</li>
+        <li>a regulatory filing, such as an annual report or 10-K,</li>
+        <li>a public statement by a named executive.</li>
+      </ul>
+      <p>We do <strong>not</strong> accept press coverage, analyst reports, vendor case studies, job postings, patents, conference rumors, or statements of plans. These often blur "plans to" into "has done", or describe one pilot as if it were the whole organization.</p>
+    </section>
+
+    <section id="limits">
+      <h2>Limits of this method</h2>
+      <ul>
+        <li><strong>A point in time.</strong> Each result carries the date it was tested. Servers change, and a result can go out of date.</li>
+        <li><strong>Our vantage point.</strong> Large sites run on content delivery networks. A visitor in another region, or a different server in the same pool, may get a different answer.</li>
+        <li><strong>Web only.</strong> We test web hosts, not mobile apps, partner APIs, or payment networks.</li>
+        <li><strong>Public claims only.</strong> An organization may have done more than it has published. Internal and at-rest cells reflect what is public, not what is true inside.</li>
+        <li><strong>Not an audit.</strong> A status describes public evidence about cryptographic algorithms. It is not a security rating, an endorsement, or a statement about overall risk.</li>
+      </ul>
+      <p>Spotted an error, or have an official source we missed? <a href="https://github.com/leo237/pqc-ready/issues">Open an issue on GitHub</a>.</p>
+    </section>
+
+    <section id="reproduce">
+      <h2>Check a result yourself</h2>
+      <p>With OpenSSL 3.5 or later (on macOS: <code>brew install openssl@3</code>), run:</p>
+      <pre><code>openssl s_client -connect www.example.com:443 -servername www.example.com \
+  -groups X25519MLKEM768:X25519:secp256r1:secp384r1 \
+  -verify_return_error -brief &lt;/dev/null</code></pre>
+      <p>Look for <code>Negotiated TLS1.3 group: X25519MLKEM768</code> (post-quantum) or <code>Peer Temp Key: X25519</code> (classical). The tracker's probe script is in the <a href="https://github.com/leo237/pqc-ready">source repository</a>.</p>
+      <p>In Chrome you can also open DevTools → Security, where the connection shows its key exchange.</p>
+    </section>
+
+    <section id="glossary">
+      <h2>Glossary</h2>
+      <dl>
+        <dt>ML-KEM</dt>
+        <dd>Module-Lattice-Based Key-Encapsulation Mechanism, NIST FIPS 203. The standard post-quantum key exchange, formerly called Kyber.</dd>
+        <dt>X25519MLKEM768</dt>
+        <dd>A hybrid TLS key exchange group: classical X25519 combined with ML-KEM-768. It is the default post-quantum group in current browsers.</dd>
+        <dt>Hybrid key exchange</dt>
+        <dd>Two key exchanges combined so that the connection stays secure if either one is unbroken.</dd>
+        <dt>Harvest now, decrypt later</dt>
+        <dd>Recording encrypted traffic today in order to decrypt it once a capable quantum computer exists.</dd>
+        <dt>TLS 1.3</dt>
+        <dd>The current version of the protocol that secures HTTPS. Post-quantum key exchange is only defined for TLS 1.3.</dd>
+        <dt>AES-256</dt>
+        <dd>A symmetric cipher with a 256-bit key, considered safe against known quantum attacks.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p><a href="../">← Back to the tracker</a></p>
+      <p>Statuses describe public evidence on the date shown. They are not a security audit.</p>
+    </div>
+  </footer>
+</body>
+</html>

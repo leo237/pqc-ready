@@ -128,7 +128,15 @@ class CheckDataTest(unittest.TestCase):
 
 
 class ShippedDatasetTest(unittest.TestCase):
-    """The first release ships five US banks with probe-backed public transit cells."""
+    """Rules every organization in the shipped data file must follow, plus the launch banks."""
+
+    LAUNCH_BANKS = {
+        "bank-of-america": ["www.bankofamerica.com", "secure.bankofamerica.com"],
+        "wells-fargo": ["www.wellsfargo.com", "connect.secure.wellsfargo.com"],
+        "chase": ["www.chase.com", "secure.chase.com"],
+        "citi": ["www.citi.com", "online.citi.com"],
+        "capital-one": ["www.capitalone.com", "verified.capitalone.com"],
+    }
 
     def setUp(self):
         self.data = json.loads((ROOT / "site" / "data" / "organizations.json").read_text())
@@ -137,30 +145,27 @@ class ShippedDatasetTest(unittest.TestCase):
     def test_passes_the_data_check(self):
         self.assertEqual(check_data.check(self.data), [])
 
-    def test_holds_exactly_the_five_banks(self):
-        self.assertEqual(
-            sorted(o["name"] for o in self.orgs),
-            ["Bank of America", "Capital One", "Chase", "Citi", "Wells Fargo"],
-        )
+    def test_includes_the_five_launch_banks_with_their_hosts(self):
+        by_id = {o["id"]: o for o in self.orgs}
+        for org_id, hosts in self.LAUNCH_BANKS.items():
+            self.assertIn(org_id, by_id)
+            self.assertEqual(by_id[org_id]["probe_hosts"], hosts, org_id)
+            self.assertEqual((by_id[org_id]["industry"], by_id[org_id]["country"]), ("Banking", "US"))
 
-    def test_each_bank_is_us_banking(self):
+    def test_ids_are_lowercase_slugs(self):
         for org in self.orgs:
-            self.assertEqual((org["industry"], org["country"]), ("Banking", "US"), org["name"])
+            self.assertRegex(org["id"], r"^[a-z0-9]+(?:-[a-z0-9]+)*$", org["name"])
 
-    def test_each_bank_probes_its_main_site_and_sign_in_hosts(self):
-        expected = {
-            "bank-of-america": ["www.bankofamerica.com", "secure.bankofamerica.com"],
-            "wells-fargo": ["www.wellsfargo.com", "connect.secure.wellsfargo.com"],
-            "chase": ["www.chase.com", "secure.chase.com"],
-            "citi": ["www.citi.com", "online.citi.com"],
-            "capital-one": ["www.capitalone.com", "verified.capitalone.com"],
-        }
-        self.assertEqual({o["id"]: o["probe_hosts"] for o in self.orgs}, expected)
+    def test_each_organization_probes_one_or_two_distinct_hosts(self):
+        for org in self.orgs:
+            hosts = org.get("probe_hosts", [])
+            self.assertIn(len(hosts), (1, 2), org["name"])
+            self.assertEqual(len(set(hosts)), len(hosts), org["name"])
 
-    def test_each_transit_public_cell_comes_from_a_probe_run(self):
+    def test_each_transit_public_cell_comes_from_a_probe_of_its_hosts(self):
         for org in self.orgs:
             cell = org["dimensions"]["transit_public"]
-            self.assertEqual(cell["method"], "probe", org["name"])
+            self.assertEqual(cell.get("method"), "probe", org["name"])
             self.assertEqual([h["host"] for h in cell["hosts"]], org["probe_hosts"], org["name"])
 
     def test_dimensions_without_official_claims_are_unknown(self):

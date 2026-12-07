@@ -52,33 +52,12 @@
       </table>
     </div>
 
-    <section class="legend" aria-labelledby="legend-title">
-      <h2 id="legend-title">Legend</h2>
-      <ul>
-        <li><span class="badge badge-ready"><span class="badge-icon" aria-hidden="true">✓</span><span class="badge-label">PQC Ready</span></span> Evidence shows post-quantum safe algorithms in use.</li>
-        <li><span class="badge badge-not_ready"><span class="badge-icon" aria-hidden="true">✕</span><span class="badge-label">Not Ready</span></span> Evidence shows algorithms that a quantum computer could break.</li>
-        <li><span class="badge badge-unknown"><span class="badge-icon" aria-hidden="true">?</span><span class="badge-label">Status Unknown</span></span> No direct test or official source names the algorithms in use.</li>
-      </ul>
-      <p class="hint">Select <span class="info-button info-sample" aria-hidden="true">i</span> next to a status to see the algorithms and the evidence.</p>
-    </section>
-
-    <section class="method" aria-labelledby="method-title">
-      <h2 id="method-title">Methodology</h2>
-      <dl>
-        <dt>Transit (public)</dt>
-        <dd>A direct test of the main website and the online banking sign-in host. The test makes one TLS handshake per host and offers the same key exchange groups as a current Chrome or Firefox. <strong>PQC Ready</strong> means every host negotiated a hybrid ML-KEM group such as X25519MLKEM768. <strong>Not Ready</strong> means a host negotiated a classical group such as X25519. Certificate signatures are shown but do not affect the status, because public certificate authorities do not issue post-quantum certificates yet.</dd>
-        <dt>Transit (internal)</dt>
-        <dd>Only an official source from the organization counts, such as its website, a regulatory filing, or a named executive's statement. Press coverage, vendor case studies and plans do not count.</dd>
-        <dt>At rest</dt>
-        <dd>Only an official source counts. AES-256 counts as post-quantum safe; AES-128 does not. Key-wrapping algorithms are not assessed.</dd>
-      </dl>
-    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap footer-row">
       <p id="as-of"></p>
-      <p>Statuses describe public evidence on the date shown. They are not a security audit.</p>
+      <p><a href="how/">How we assess readiness</a></p>
     </div>
   </footer>
 

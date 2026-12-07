@@ -183,14 +183,23 @@ describe("static site", () => {
   const html = readFileSync(siteFile("index.html"), "utf8");
   const js = readFileSync(siteFile("js/app.js"), "utf8");
 
-  test("uses only relative paths for scripts, styles and icons", () => {
-    const refs = [...html.matchAll(/\b(?:src|href)="([^"]+)"/g)].map((m) => m[1]);
-    assert.ok(refs.length >= 3);
-    for (const ref of refs) assert.doesNotMatch(ref, /^(\/|https?:)/, ref);
+  const how = readFileSync(siteFile("how/index.html"), "utf8");
+
+  test("uses only relative paths for scripts, styles, icons and internal links", () => {
+    for (const page of [html, how]) {
+      const refs = [...page.matchAll(/\b(?:src|href)="([^"]+)"/g)].map((m) => m[1]);
+      assert.ok(refs.length >= 3);
+      for (const ref of refs) {
+        if (ref.startsWith("https://github.com/leo237/pqc-ready")) continue; // outbound links, not loads
+        assert.doesNotMatch(ref, /^(\/|https?:)/, ref);
+      }
+    }
   });
 
-  test("declares a Content Security Policy with default-src 'self'", () => {
-    assert.match(html, /<meta http-equiv="Content-Security-Policy" content="default-src 'self';/);
+  test("declares a Content Security Policy with default-src 'self' on every page", () => {
+    for (const page of [html, how]) {
+      assert.match(page, /<meta http-equiv="Content-Security-Policy" content="default-src 'self';/);
+    }
   });
 
   test("holds no organization data in HTML or JS", () => {

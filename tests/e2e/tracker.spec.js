@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { readFileSync } from "node:fs";
 
 const DATA_GLOB = "**/data/organizations.json";
 
@@ -68,13 +69,14 @@ const cell = (page, org, dim) =>
   page.locator("#tracker tbody tr", { has: page.locator("th", { hasText: org }) }).locator(`td[data-dimension="${dim}"]`);
 
 test.describe("with the shipped data file", () => {
-  test("loads relative data under a subpath and renders the five banks", async ({ page }) => {
+  test("loads relative data under a subpath and renders every organization", async ({ page }) => {
+    const shipped = JSON.parse(readFileSync(new URL("../../site/data/organizations.json", import.meta.url), "utf8"));
     const requests = [];
     page.on("request", (r) => requests.push(new URL(r.url()).pathname));
     await page.goto("./");
-    await expect(page.locator("#tracker tbody tr")).toHaveCount(5);
+    await expect(page.locator("#tracker tbody tr")).toHaveCount(shipped.organizations.length);
     expect(requests).toContain("/site/data/organizations.json");
-    expect(await rowNames(page)).toEqual(["Bank of America", "Capital One", "Chase", "Citi", "Wells Fargo"]);
+    expect(await rowNames(page)).toEqual(expect.arrayContaining(["Bank of America", "Capital One", "Chase", "Citi", "Wells Fargo"]));
     await expect(page.locator("#as-of")).toHaveText(/^Data as of \d{4}-\d{2}-\d{2}$/);
   });
 
@@ -82,7 +84,8 @@ test.describe("with the shipped data file", () => {
     const origins = new Set();
     page.on("request", (r) => origins.add(new URL(r.url()).origin));
     await page.goto("./");
-    await expect(page.locator("#tracker tbody tr")).toHaveCount(5);
+    await expect(page.locator("#tracker")).toBeVisible();
+    await page.goto("how/");
     expect([...origins]).toEqual(["http://127.0.0.1:4173"]);
   });
 });
@@ -141,8 +144,16 @@ test.describe("rendering", () => {
     expect(await rowNames(page)).toEqual(["Alpha Insurance", "Mid Bank", "Zeta Bank"]);
   });
 
-  test("shows a legend for the three statuses", async ({ page }) => {
-    await expect(page.locator(".legend .badge-label")).toHaveText(["PQC Ready", "Not Ready", "Status Unknown"]);
+  test("keeps the main page to the table: no legend or methodology", async ({ page }) => {
+    await expect(page.locator(".legend, .method, #method-title")).toHaveCount(0);
+  });
+
+  test("footer links to the how page", async ({ page }) => {
+    const link = page.locator("footer").getByRole("link", { name: "How we assess readiness" });
+    await expect(link).toHaveAttribute("href", "how/");
+    await link.click();
+    await expect(page).toHaveURL(/\/site\/how\/$/);
+    await expect(page.locator("h1")).toHaveText("How we assess readiness");
   });
 
   test("info button has a descriptive accessible name", async ({ page }) => {
@@ -440,6 +451,44 @@ test.describe("accessibility", () => {
       await page.goto("./");
       await expect(page.locator("#tracker")).toBeVisible();
       await cell(page, "Zeta Bank", "at_rest").locator("button").focus();
+      const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+      expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`)).toEqual([]);
+    });
+  }
+});
+
+test.describe("how page", () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto("how/");
+  });
+
+  test("explains the three statuses", async ({ page }) => {
+    await expect(page.locator("#statuses .badge-label")).toHaveText(["PQC Ready", "Not Ready", "Status Unknown"]);
+  });
+
+  test("covers each dimension, the evidence rules and the limits", async ({ page }) => {
+    for (const id of ["why", "public", "internal", "at-rest", "evidence", "limits", "reproduce", "glossary"]) {
+      await expect(page.locator(`section#${id} h2`)).toBeVisible();
+    }
+    await expect(page.locator("#public")).toContainText("X25519MLKEM768, X25519, secp256r1, secp384r1");
+    await expect(page.locator("#reproduce")).toContainText("X25519MLKEM768:X25519:secp256r1:secp384r1");
+    await expect(page.locator("#at-rest")).toContainText("AES-256");
+  });
+
+  test("every table-of-contents link points at a section on the page", async ({ page }) => {
+    const targets = await page.locator(".toc a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+    expect(targets.length).toBe(9);
+    for (const t of targets) await expect(page.locator(t)).toHaveCount(1);
+  });
+
+  test("links back to the tracker with a relative path", async ({ page }) => {
+    await page.getByRole("link", { name: "← Back to the tracker" }).click();
+    await expect(page.locator("#tracker")).toBeVisible();
+  });
+
+  for (const scheme of ["light", "dark"]) {
+    test(`has no axe violations in ${scheme} mode`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: scheme, reducedMotion: "reduce" });
       const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
       expect(results.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(", ")}`)).toEqual([]);
     });
