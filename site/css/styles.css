@@ -196,8 +196,8 @@ button.info-button::before { content: ""; position: absolute; inset: -8px; }
 .tip-heading { margin: 0 0 2px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tip-muted); }
 .tip-list { margin: 0 0 10px; padding: 0; list-style: none; }
 .tip-list li { overflow-wrap: anywhere; }
-.tip-hosts li { display: flex; justify-content: space-between; gap: 12px; }
-.tip-host, .tip-group { font-family: var(--mono); font-size: 12px; }
+.tip-hosts li + li { margin-top: 4px; }
+.tip-host, .tip-group { display: block; font-family: var(--mono); font-size: 12px; }
 .tip-group { color: var(--tip-muted); }
 .tip-meta { margin: 0; color: var(--tip-muted); }
 .tip-source { color: var(--tip-link); }
