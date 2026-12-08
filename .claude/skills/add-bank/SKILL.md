@@ -49,6 +49,14 @@ If the bank has no retail banking (an investment or custody bank), test its main
 client sign-in host it links to. Prefer a consumer brand where one exists, such as Marcus for
 Goldman Sachs. Say so in your report.
 
+If the bank is a group with several retail brands, test the group's main site plus the sign-in host
+of its largest retail brand (BPCE → Caisse d'Epargne, BayernLB → DKB). For the central bank of a
+cooperative group, test the shared online banking platform of its member banks (Iccrea → Relax Banking).
+
+When asked for a country's "top N" banks, rank by total assets. Leave out state policy and development
+banks with no everyday banking (KfW, China Development Bank, Cassa Depositi e Prestiti), and local
+wholesale units of foreign groups the tracker already rates (J.P. Morgan SE).
+
 - If the script says **no sign-in host found**, the form is probably on the main host. Then use that host only.
 - If the fetch **fails or times out** (some banks block scripts), fetch the home page with the `web-fetch` agent. Ask it which host the "Sign in" / "Log in" link or form points to. If that also fails, ask the user.
 

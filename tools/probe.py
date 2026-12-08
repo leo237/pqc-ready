@@ -139,6 +139,9 @@ def probe_host(host: str, openssl: str, timeout: float = HANDSHAKE_TIMEOUT_S) ->
         # Refuse an unverified certificate, so a TLS-inspecting proxy is not reported as the host.
         "-verify_return_error",
         "-verify_hostname", host,
+        # Browsers still connect to servers without RFC 5746 secure renegotiation; OpenSSL 3 refuses them.
+        # Allow the handshake so the probe reads what a browser negotiates. Renegotiation itself never happens.
+        "-legacy_server_connect",
         "-brief",
     ]
     try:

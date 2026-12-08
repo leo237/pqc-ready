@@ -127,6 +127,11 @@ class ProbeHostTest(unittest.TestCase):
         self.assertEqual(argv[argv.index("-verify_hostname") + 1], "hybrid.example")
         self.assertEqual(call["stdin"], "", "the probe must send no HTTP request")
 
+    def test_allows_servers_without_secure_renegotiation_like_a_browser(self):
+        probe.probe_host("hybrid.example", FAKE)
+        (call,) = self.calls()
+        self.assertIn("-legacy_server_connect", call["argv"])
+
 
 class CliTest(unittest.TestCase):
     def setUp(self):

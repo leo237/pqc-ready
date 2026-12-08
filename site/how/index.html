@@ -62,13 +62,21 @@
         <li><strong>The online banking sign-in host</strong>, such as <code>secure.chase.com</code>. This is the host that the "Sign in" form posts to, or that signed-in traffic uses. It often sits behind a different network provider from the marketing site.</li>
       </ul>
       <p>If an organization signs customers in on its main host, we test only that host. The hosts tested for each organization are listed in its tooltip.</p>
-      <p>Some banks have no personal online banking in the market we track: Goldman Sachs, BNY, and Standard Chartered in the UK. For them we test the client sign-in host that their main site links to, using the consumer brand where one exists (Marcus, for Goldman Sachs). We skip business and corporate banking portals.</p>
+      <p>Some banks need a choice of sign-in host:</p>
+      <ul>
+        <li><strong>Groups with several retail brands.</strong> We test the group's main website and the sign-in host of its largest retail brand. For example, Groupe BPCE is tested on Caisse d'Epargne, and BayernLB on DKB. The tooltip lists both hosts.</li>
+        <li><strong>Central banks of cooperative groups</strong>, such as Gruppo BCC Iccrea, test the shared online banking platform their member banks use.</li>
+        <li><strong>Banks without personal online banking</strong> in the country we track, such as Goldman Sachs, BNY or DZ Bank, test the client sign-in host their main site links to. Where a consumer brand exists, we use it (Marcus, for Goldman Sachs).</li>
+      </ul>
+      <p>Otherwise we skip business and corporate banking portals.</p>
+      <p>We rank banks by total assets. We leave out state policy and development banks that offer no everyday banking, such as KfW or China Development Bank. We also leave out the local wholesale units of foreign groups that the tracker already rates.</p>
 
       <h3>How the test works</h3>
       <ol>
         <li>We open one TLS connection to port 443 of each host, with the host name in SNI, using OpenSSL 3.5.</li>
         <li>We offer the key exchange groups that current Chrome and Firefox offer, in their order: <code>X25519MLKEM768</code>, <code>X25519</code>, <code>secp256r1</code>, <code>secp384r1</code>. The server then picks one, exactly as it would for a real visitor.</li>
         <li>We check the certificate against the public trust store and the host name. If the check fails, we record the host as unreachable. This stops a network proxy from being mistaken for the bank.</li>
+        <li>We allow servers that lack secure renegotiation (RFC 5746). Browsers still connect to them, and OpenSSL 3 refuses them by default. No renegotiation takes place.</li>
         <li>We record the negotiated group, the TLS version, and the certificate signature algorithm. We send no HTTP request, and the load is the same as one page visit.</li>
       </ol>
 
@@ -143,8 +151,8 @@
       <p>With OpenSSL 3.5 or later (on macOS: <code>brew install openssl@3</code>), run:</p>
       <pre><code>openssl s_client -connect www.example.com:443 -servername www.example.com \
   -groups X25519MLKEM768:X25519:secp256r1:secp384r1 \
-  -verify_return_error -brief &lt;/dev/null</code></pre>
-      <p>Look for <code>Negotiated TLS1.3 group: X25519MLKEM768</code> (post-quantum) or <code>Peer Temp Key: X25519</code> (classical). The tracker's probe script is in the <a href="https://github.com/leo237/pqc-ready">source repository</a>.</p>
+  -verify_return_error -legacy_server_connect -brief &lt;/dev/null</code></pre>
+      <p>Look for <code>Negotiated TLS1.3 group: X25519MLKEM768</code> (post-quantum) or <code>Peer Temp Key: X25519</code> (classical). A connection with no temporary key at all uses static RSA key exchange, which is also classical. The tracker's probe script is in the <a href="https://github.com/leo237/pqc-ready">source repository</a>.</p>
       <p>In Chrome you can also open DevTools → Security, where the connection shows its key exchange.</p>
     </section>
 

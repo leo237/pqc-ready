@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "organizations": [
     {
       "id": "bank-of-america",
@@ -34,7 +34,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -78,7 +78,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -122,7 +122,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -166,7 +166,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -211,7 +211,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -256,7 +256,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -300,7 +300,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -344,7 +344,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -389,7 +389,7 @@
               "signature": "ecdsa_secp256r1_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -433,7 +433,7 @@
               "signature": "ecdsa_secp256r1_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -469,7 +469,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -513,7 +513,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -557,7 +557,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -601,7 +601,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -645,7 +645,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -689,7 +689,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -733,7 +733,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -777,7 +777,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -823,7 +823,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -867,7 +867,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -912,7 +912,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -956,7 +956,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1002,7 +1002,7 @@
               "signature": "rsa_pkcs1_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1048,7 +1048,7 @@
               "signature": "rsa_pkcs1_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1093,7 +1093,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1137,7 +1137,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1182,7 +1182,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1227,7 +1227,7 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1273,7 +1273,7 @@
               "signature": "rsa_pkcs1_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
@@ -1317,7 +1317,3001 @@
               "signature": "rsa_pss_rsae_sha256"
             }
           ],
-          "checked_at": "2026-12-07",
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "rbc-royal-bank",
+      "name": "RBC Royal Bank",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.rbcroyalbank.com",
+        "secure.royalbank.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.rbcroyalbank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.royalbank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "td-canada-trust",
+      "name": "TD Canada Trust",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.td.com",
+        "authentication.td.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.td.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "authentication.td.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "scotiabank",
+      "name": "Scotiabank",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.scotiabank.com",
+        "secure.scotiabank.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.scotiabank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.scotiabank.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bmo",
+      "name": "BMO",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.bmo.com",
+        "www1.bmo.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bmo.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www1.bmo.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cibc",
+      "name": "CIBC",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.cibc.com",
+        "www.cibconline.cibc.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.cibc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.cibconline.cibc.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "national-bank-of-canada",
+      "name": "National Bank of Canada",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.nbc.ca",
+        "app.bnc.ca"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.nbc.ca",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "app.bnc.ca",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "desjardins",
+      "name": "Desjardins",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.desjardins.com",
+        "accweb.mouv.desjardins.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.desjardins.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "accweb.mouv.desjardins.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "atb-financial",
+      "name": "ATB Financial",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.atb.com",
+        "personal.atb.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.atb.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "personal.atb.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "eq-bank",
+      "name": "EQ Bank",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.eqbank.ca",
+        "secure.eqbank.ca"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.eqbank.ca",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "secure.eqbank.ca",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "laurentian-bank",
+      "name": "Laurentian Bank",
+      "industry": "Banking",
+      "country": "CA",
+      "probe_hosts": [
+        "www.laurentianbank.ca",
+        "cartescredit.banquelaurentienne.ca"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature",
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.laurentianbank.ca",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            },
+            {
+              "host": "cartescredit.banquelaurentienne.ca",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bnp-paribas",
+      "name": "BNP Paribas",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "mabanque.bnpparibas"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "mabanque.bnpparibas",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "credit-agricole",
+      "name": "Crédit Agricole",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.credit-agricole.fr",
+        "espace-client.credit-agricole.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.credit-agricole.fr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "espace-client.credit-agricole.fr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bpce",
+      "name": "Groupe BPCE (Caisse d'Epargne)",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.caisse-epargne.fr",
+        "www.icgauth.caisse-epargne.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.caisse-epargne.fr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.icgauth.caisse-epargne.fr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "societe-generale",
+      "name": "Société Générale",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "particuliers.sg.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "particuliers.sg.fr",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "credit-mutuel",
+      "name": "Crédit Mutuel",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.creditmutuel.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha512 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.creditmutuel.fr",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha512"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "la-banque-postale",
+      "name": "La Banque Postale",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.labanquepostale.fr",
+        "voscomptesenligne.labanquepostale.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.labanquepostale.fr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "voscomptesenligne.labanquepostale.fr",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "hsbc-continental-europe",
+      "name": "HSBC Continental Europe",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.hsbc.fr",
+        "www.secure.hsbcnet.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.hsbc.fr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.secure.hsbcnet.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "credit-mutuel-arkea",
+      "name": "Crédit Mutuel Arkéa",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.cmb.fr",
+        "mon.cmb.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp384r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.cmb.fr",
+              "reachable": true,
+              "group": "secp384r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "mon.cmb.fr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cic",
+      "name": "CIC",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.cic.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha512 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.cic.fr",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha512"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "lcl",
+      "name": "LCL",
+      "industry": "Banking",
+      "country": "FR",
+      "probe_hosts": [
+        "www.lcl.fr",
+        "monespace.lcl.fr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.lcl.fr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "monespace.lcl.fr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "deutsche-bank",
+      "name": "Deutsche Bank",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.deutsche-bank.de",
+        "meine.deutsche-bank.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.deutsche-bank.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "meine.deutsche-bank.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "dz-bank",
+      "name": "DZ Bank",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.dzbank.de",
+        "dzbanking.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp384r1 key exchange (classical)",
+            "rsa_pss_rsae_sha512 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.dzbank.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "dzbanking.com",
+              "reachable": true,
+              "group": "secp384r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha512"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "commerzbank",
+      "name": "Commerzbank",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.commerzbank.de",
+        "kunden.commerzbank.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.commerzbank.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "kunden.commerzbank.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "lbbw",
+      "name": "LBBW",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.lbbw.de",
+        "www.bw-bank.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.lbbw.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.bw-bank.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "hypovereinsbank",
+      "name": "HypoVereinsbank",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.hypovereinsbank.de",
+        "my.hypovereinsbank.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.hypovereinsbank.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "my.hypovereinsbank.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "ing-deutschland",
+      "name": "ING Deutschland",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.ing.de",
+        "banking.ing.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.ing.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "banking.ing.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bayernlb",
+      "name": "BayernLB",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.bayernlb.de",
+        "banking.dkb.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)"
+          ],
+          "hosts": [
+            {
+              "host": "www.bayernlb.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "banking.dkb.de",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "helaba",
+      "name": "Helaba",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.helaba.com",
+        "www.frankfurter-sparkasse.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.helaba.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.frankfurter-sparkasse.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "nord-lb",
+      "name": "NORD/LB",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.nordlb.de",
+        "www.blsk.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.nordlb.de",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.blsk.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "dekabank",
+      "name": "DekaBank",
+      "industry": "Banking",
+      "country": "DE",
+      "probe_hosts": [
+        "www.deka.de"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.deka.de",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "intesa-sanpaolo",
+      "name": "Intesa Sanpaolo",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.intesasanpaolo.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.intesasanpaolo.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "unicredit",
+      "name": "UniCredit",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.unicredit.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.unicredit.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "monte-dei-paschi",
+      "name": "Monte dei Paschi di Siena",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.mps.it",
+        "digital.mps.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.mps.it",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            },
+            {
+              "host": "digital.mps.it",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bper-banca",
+      "name": "BPER Banca",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.bper.it",
+        "homebanking.bpergroup.net"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bper.it",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "homebanking.bpergroup.net",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "banco-bpm",
+      "name": "Banco BPM",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.bancobpm.it",
+        "youweb.bancobpm.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bancobpm.it",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "youweb.bancobpm.it",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bcc-iccrea",
+      "name": "Gruppo BCC Iccrea",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.gruppobcciccrea.it",
+        "www.relaxbanking.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.gruppobcciccrea.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.relaxbanking.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mediobanca",
+      "name": "Mediobanca",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.mediobanca.com",
+        "www.mediobancapremier.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.mediobanca.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "www.mediobancapremier.com",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "cassa-centrale-banca",
+      "name": "Cassa Centrale Banca",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.cassacentrale.it",
+        "www.inbank.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.cassacentrale.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.inbank.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bnl",
+      "name": "BNL",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "bnl.it",
+        "banking.bnl.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "bnl.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "banking.bnl.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "credit-agricole-italia",
+      "name": "Crédit Agricole Italia",
+      "industry": "Banking",
+      "country": "IT",
+      "probe_hosts": [
+        "www.credit-agricole.it",
+        "nowbanking.credit-agricole.it"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.credit-agricole.it",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "nowbanking.credit-agricole.it",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mufg-bank",
+      "name": "MUFG Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.bk.mufg.jp",
+        "directg.s.bk.mufg.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.bk.mufg.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "directg.s.bk.mufg.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "smbc",
+      "name": "Sumitomo Mitsui Banking Corporation (SMBC)",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.smbc.co.jp",
+        "direct.smbc.co.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519 key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.smbc.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "direct.smbc.co.jp",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mizuho-bank",
+      "name": "Mizuho Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.mizuhobank.co.jp",
+        "web.ib.mizuhobank.co.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.mizuhobank.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "web.ib.mizuhobank.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "japan-post-bank",
+      "name": "Japan Post Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.jp-bank.japanpost.jp",
+        "direct.jp-bank.japanpost.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.jp-bank.japanpost.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "direct.jp-bank.japanpost.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "norinchukin-bank",
+      "name": "Norinchukin Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.nochubank.or.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.nochubank.or.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "sumitomo-mitsui-trust-bank",
+      "name": "Sumitomo Mitsui Trust Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.smtb.jp",
+        "direct.smtb.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.smtb.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "direct.smtb.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "resona-bank",
+      "name": "Resona Bank",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.resonabank.co.jp",
+        "ib.resonabank.co.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.resonabank.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "ib.resonabank.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mufg-trust-bank",
+      "name": "Mitsubishi UFJ Trust and Banking",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.tr.mufg.jp",
+        "www.direct.tr.mufg.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.tr.mufg.jp",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "www.direct.tr.mufg.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "fukuoka-bank",
+      "name": "Bank of Fukuoka",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.fukuokabank.co.jp",
+        "direct.fukuokabank.co.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.fukuokabank.co.jp",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "direct.fukuokabank.co.jp",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bank-of-yokohama",
+      "name": "Bank of Yokohama",
+      "industry": "Banking",
+      "country": "JP",
+      "probe_hosts": [
+        "www.boy.co.jp",
+        "www.parasol.anser.ne.jp"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "ecdsa_secp256r1_sha256 signature",
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.boy.co.jp",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "ecdsa_secp256r1_sha256"
+            },
+            {
+              "host": "www.parasol.anser.ne.jp",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "icbc",
+      "name": "Industrial and Commercial Bank of China (ICBC)",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.icbc.com.cn",
+        "mybank.icbc.com.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.icbc.com.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "mybank.icbc.com.cn",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "china-construction-bank",
+      "name": "China Construction Bank",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.ccb.com",
+        "ibsbjstar.ccb.com.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "RSA (static) key exchange (classical)",
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.ccb.com",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            },
+            {
+              "host": "ibsbjstar.ccb.com.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "agricultural-bank-of-china",
+      "name": "Agricultural Bank of China",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.abchina.com.cn",
+        "perbank.abchina.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.abchina.com.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "perbank.abchina.com",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bank-of-china",
+      "name": "Bank of China",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.boc.cn",
+        "ebsnew.boc.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.boc.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "ebsnew.boc.cn",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "postal-savings-bank-of-china",
+      "name": "Postal Savings Bank of China",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.psbc.com",
+        "pbank.psbc.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature",
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.psbc.com",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "pbank.psbc.com",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "bank-of-communications",
+      "name": "Bank of Communications",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.bankcomm.com",
+        "pbank.95559.com.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.bankcomm.com",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            },
+            {
+              "host": "pbank.95559.com.cn",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "china-merchants-bank",
+      "name": "China Merchants Bank",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.cmbchina.com",
+        "pbsz.ebank.cmbchina.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.cmbchina.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            },
+            {
+              "host": "pbsz.ebank.cmbchina.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "industrial-bank",
+      "name": "Industrial Bank",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.cib.com.cn",
+        "personalbank.cib.com.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.cib.com.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "personalbank.cib.com.cn",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "spdb",
+      "name": "Shanghai Pudong Development Bank",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.spdb.com.cn",
+        "pbank.spdb.com.cn"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.spdb.com.cn",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            },
+            {
+              "host": "pbank.spdb.com.cn",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "china-citic-bank",
+      "name": "China CITIC Bank",
+      "industry": "Banking",
+      "country": "CN",
+      "probe_hosts": [
+        "www.citicbank.com",
+        "i.bank.ecitic.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.citicbank.com",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "i.bank.ecitic.com",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "kb-kookmin-bank",
+      "name": "KB Kookmin Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.kbstar.com",
+        "obank.kbstar.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.kbstar.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            },
+            {
+              "host": "obank.kbstar.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "shinhan-bank",
+      "name": "Shinhan Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.shinhan.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.shinhan.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "hana-bank",
+      "name": "Hana Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.kebhana.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.kebhana.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "woori-bank",
+      "name": "Woori Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.wooribank.com",
+        "spib.wooribank.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.wooribank.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            },
+            {
+              "host": "spib.wooribank.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "ibk",
+      "name": "Industrial Bank of Korea (IBK)",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.ibk.co.kr",
+        "mybank.ibk.co.kr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.ibk.co.kr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "mybank.ibk.co.kr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "nh-nonghyup-bank",
+      "name": "NH NongHyup Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "banking.nonghyup.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha512 signature"
+          ],
+          "hosts": [
+            {
+              "host": "banking.nonghyup.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha512"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "busan-bank",
+      "name": "Busan Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.busanbank.co.kr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "X25519 key exchange (classical)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.busanbank.co.kr",
+              "reachable": true,
+              "group": "X25519",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "standard-chartered-korea",
+      "name": "Standard Chartered Bank Korea",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.standardchartered.co.kr",
+        "open.standardchartered.co.kr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "ready",
+          "algorithms": [
+            "X25519MLKEM768 key exchange (hybrid ML-KEM)",
+            "rsa_pss_rsae_sha256 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.standardchartered.co.kr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            },
+            {
+              "host": "open.standardchartered.co.kr",
+              "reachable": true,
+              "group": "X25519MLKEM768",
+              "tls_version": "TLSv1.3",
+              "signature": "rsa_pss_rsae_sha256"
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "im-bank",
+      "name": "iM Bank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.imbank.co.kr"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "RSA (static) key exchange (classical)"
+          ],
+          "hosts": [
+            {
+              "host": "www.imbank.co.kr",
+              "reachable": true,
+              "group": "RSA (static)",
+              "tls_version": "TLSv1.2",
+              "signature": null
+            }
+          ],
+          "checked_at": "2026-12-08",
+          "method": "probe",
+          "source": null
+        },
+        "transit_internal": {
+          "status": "unknown"
+        },
+        "at_rest": {
+          "status": "unknown"
+        }
+      }
+    },
+    {
+      "id": "kakaobank",
+      "name": "KakaoBank",
+      "industry": "Banking",
+      "country": "KR",
+      "probe_hosts": [
+        "www.kakaobank.com"
+      ],
+      "dimensions": {
+        "transit_public": {
+          "status": "not_ready",
+          "algorithms": [
+            "secp256r1 key exchange (classical)",
+            "rsa_pkcs1_sha512 signature"
+          ],
+          "hosts": [
+            {
+              "host": "www.kakaobank.com",
+              "reachable": true,
+              "group": "secp256r1",
+              "tls_version": "TLSv1.2",
+              "signature": "rsa_pkcs1_sha512"
+            }
+          ],
+          "checked_at": "2026-12-08",
           "method": "probe",
           "source": null
         },
