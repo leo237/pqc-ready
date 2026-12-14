@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Add a bank to site/data/organizations.json with every dimension unknown.
+"""Add a bank or brokerage to site/data/organizations.json with every dimension unknown.
 
 Usage:
   add_bank_entry.py --id us-bank --name "U.S. Bank" --country US \
-      --host www.usbank.com --host onlinebanking.usbank.com [--data PATH]
+      --host www.usbank.com --host onlinebanking.usbank.com [--industry Brokerage] [--data PATH]
 
-The industry is always "Banking". Run tools/probe.py --only ID afterwards to fill
+The industry is "Banking" (default) or "Brokerage". Run tools/probe.py --only ID afterwards to fill
 transit_public. Refuses a duplicate id, a duplicate name, a bad country code,
 or more than two hosts. Standard library only; writes the file in the same format
 tools/probe.py uses (2-space JSON, trailing newline).
@@ -20,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "tools"))
 from check_data import ISO_ALPHA2  # noqa: E402
 
+INDUSTRIES = ("Banking", "Brokerage")
+
 HOST_RE = re.compile(r"^(?=.{1,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,}$")
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -30,6 +32,7 @@ def main(argv):
     ap.add_argument("--name", required=True, help="display name, e.g. 'U.S. Bank'")
     ap.add_argument("--country", required=True, help="ISO 3166-1 alpha-2 code, e.g. US")
     ap.add_argument("--host", action="append", required=True, help="main host first, then the sign-in host")
+    ap.add_argument("--industry", default="Banking", choices=INDUSTRIES, help="default: Banking")
     ap.add_argument("--data", default=str(ROOT / "site" / "data" / "organizations.json"))
     args = ap.parse_args(argv)
 
@@ -60,7 +63,7 @@ def main(argv):
     data["organizations"].append({
         "id": args.id,
         "name": args.name,
-        "industry": "Banking",
+        "industry": args.industry,
         "country": args.country,
         "probe_hosts": hosts,
         "dimensions": {
@@ -70,7 +73,7 @@ def main(argv):
         },
     })
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"added {args.id} ({args.name}, {args.country}) with hosts {', '.join(hosts)}")
+    print(f"added {args.id} ({args.name}, {args.industry}, {args.country}) with hosts {', '.join(hosts)}")
     print(f"next: python3 tools/probe.py --only {args.id}")
     return 0
 

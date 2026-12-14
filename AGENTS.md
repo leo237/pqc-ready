@@ -76,4 +76,4 @@ cell. Re-run the probe instead.
 
 ## Adding an organization
 
-Use the `add-bank` skill (`.claude/skills/add-bank/SKILL.md`). Only banks are supported for now.
+Use the `add-bank` skill (`.claude/skills/add-bank/SKILL.md`). Banks and brokerages are supported for now.

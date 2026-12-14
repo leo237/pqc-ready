@@ -44,9 +44,9 @@ python3 tools/probe.py --only citi    # one organization
 
 The probe opens one TLS connection per host. It offers the same key exchange groups as a current browser and verifies the certificate. It sends no HTTP request. It updates only the `transit_public` cells and the file's `updated_at`.
 
-### Add a bank
+### Add a bank or brokerage
 
-With Claude Code, ask, for example, *"add U.S. Bank to the tracker"*. The [`add-bank` skill](.claude/skills/add-bank/SKILL.md) then finds the sign-in host, adds the entry, runs the probe, researches official claims, and validates the result. By hand:
+With Claude Code, ask, for example, *"add U.S. Bank to the tracker"* or *"add Zerodha to the tracker"*. The [`add-bank` skill](.claude/skills/add-bank/SKILL.md) then finds the sign-in host, adds the entry, runs the probe, researches official claims, and validates the result. By hand:
 
 ```sh
 python3 .claude/skills/add-bank/scripts/find_signin_hosts.py https://www.usbank.com/
@@ -95,7 +95,7 @@ tools/
   probe.py                  public-transit TLS probe (OpenSSL 3.5+)
   check_data.py             evidence-rule checker
 tests/                      js/ (node:test), py/ (unittest), e2e/ (Playwright)
-.claude/skills/add-bank/    skill and helper scripts for adding banks
+.claude/skills/add-bank/    skill and helper scripts for adding banks and brokerages
 .github/workflows/pages.yml test, then deploy site/ to GitHub Pages
 AGENTS.md                   conventions for coding agents (CLAUDE.md imports it)
 ```

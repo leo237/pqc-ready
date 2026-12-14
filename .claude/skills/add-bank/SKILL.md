@@ -1,6 +1,6 @@
 ---
 name: add-bank
-description: Add a bank to the PQC Readiness Tracker and test it. Finds the bank's sign-in host, probes its public TLS key exchange for post-quantum (ML-KEM) support, searches official sources for internal-transit and at-rest claims, and validates the data. Use when the user asks to add, test, track, or assess a bank (or several banks) in this repo. Banking industry only for now.
+description: Add a bank or a brokerage to the PQC Readiness Tracker and test it. Finds its sign-in host, probes its public TLS key exchange for post-quantum (ML-KEM) support, searches official sources for internal-transit and at-rest claims, and validates the data. Use when the user asks to add, test, track, or assess a bank or brokerage (or several) in this repo. Banking and Brokerage industries only for now.
 ---
 
 # Add a bank to the tracker
@@ -11,7 +11,15 @@ under the evidence rules in `AGENTS.md`. Work from the repository root.
 Inputs: the bank's name. Ask the user only for what you cannot find: the country, if the
 name is ambiguous ("Santander" exists in several countries), or the sign-in host, if step 3 fails.
 
-Scope: **Banking only.** If asked for another industry, say the skill covers banks for now and stop.
+Scope: **Banking and Brokerage only.** If asked for another industry, say the skill covers banks and
+brokerages for now and stop.
+
+For a **brokerage**, follow the same steps with `--industry Brokerage` in step 3:
+- Name the brokerage brand customers open an account with, e.g. `Charles Schwab`, `Zerodha`.
+- The sign-in host is the one for the retail trading account (web trading platform or client login).
+- If the brokerage signs customers in through its parent bank's host (J.P. Morgan Self-Directed
+  Investing on `secure.chase.com`), test that host and say so. A brand-new name is still needed.
+- "Top N" brokerages: in the US rank by retail client assets; in India by NSE active clients.
 
 ## 1. Identify the bank
 
